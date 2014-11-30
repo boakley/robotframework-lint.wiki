@@ -4,7 +4,7 @@ The Keyword class represents a robotframework keyword. An instance of this objec
 * **name** contains the name of the keyword
 * **parent** contains a reference to the parent (suite or resource file) object in which this keyword is defined. 
 * **path** is an absolute path for the file that contains this keyword
-* **rows** is a list of [[Rows|The Row object]] in the keyword. A row is built from one line of text in the source file, and is parsed to be a list of strings. 
+* **rows** is a list of [[Rows|The Row class]] in the keyword. A row is built from one line of text in the source file, and is parsed to be a list of strings. 
 * **settings** is a list of [[Statements|The Statement class]] for the settings in a keyword. 
 * **statements** is a list of all [[Statements|The Statement class]] in the keyword. In effect, this is the combination of **steps** and **settings**
 * **steps** is a list of [[Statements|The Statement class]] in the keyword, excluding settings.
