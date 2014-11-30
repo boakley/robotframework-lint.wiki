@@ -1,4 +1,4 @@
-The Testcase class represents a robotframework testcase. An instance of this object is what is passed to instances of [[TestcaseRule|The TestcaseRule class]]. It has the following attributes:
+The Testcase class represents a robotframework testcase. An instance of this object is what is passed to instances of [[TestRule|The TestRule class]]. It has the following attributes:
 
 * **linenumber** contains the line number in the suite or resource file where this testcase begins
 * **name** contains the name of the testcase
