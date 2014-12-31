@@ -1,0 +1,1 @@
+The RobotFile class is an abstract class that is the superclass of the [[SuiteFile|The SuiteFile class]] and the [[ResourceFile|The ResourceFile class]] class. An instance of this class is what is passed to the `apply` method of all [[General|The GeneralRule class]] rules.
