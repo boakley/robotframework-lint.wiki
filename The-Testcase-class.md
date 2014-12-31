@@ -4,7 +4,7 @@ The Testcase class represents a robotframework testcase. An instance of this obj
 * **name** contains the name of the testcase
 * **parent** contains a reference to the parent (suite or resource file) that has this testcase
 * **path** is an absolute path for the file that contains this testcase
-* **rows** is a list of [[Rows|The Row object]] in the table. A row is built from one line of text in the source file, and is parsed to be a list of strings. 
+* **rows** is a list of [[Rows|The Row class]] in the table. A row is built from one line of text in the source file, and is parsed to be a list of strings. 
 * **settings** is a list of [[Statements|The Statement class]] for the settings in a testcase. 
 * **statements** is a list of all [[Statements|The Statement class]] in the testcase. In effect, this is the combination of **steps** and **settings**
 * **steps** is a list of [[Statements|The Statement class]] in the testcase, excluding settings.
