@@ -1,4 +1,4 @@
-When a suite rule is run, the rule is passed an instance of the Suite class. The class represents the suite being processed. It has the following attributes and methods:
+When a suite rule is run, the rule is passed an instance of the SuiteFile class. The class represents the suite being processed. It has the following attributes and methods:
 
 * **name** contains the name of the suite.
 
@@ -13,5 +13,8 @@ When a suite rule is run, the rule is passed an instance of the Suite class. The
 * **testcases** is a generator that returns a [[Test|The Test class]] object representing each of the testcases defined in the file.
 
 * **path** is the fully qualified path to the file being processed
+
+* **raw_text** is the raw UTF8 text that was read from the file, prior to any parsing or manipulation
+
 
  
