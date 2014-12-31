@@ -10,7 +10,7 @@ When a suite rule is run, the rule is passed an instance of the SuiteFile class.
 
 * **keywords** is a generator that returns a [[Keyword|The Keyword class]] object representing each of the keywords defined in the file.
 
-* **testcases** is a generator that returns a [[Test|The Test class]] object representing each of the testcases defined in the file.
+* **testcases** is a generator that returns a [[Testcase|The Testcase class]] object representing each of the testcases defined in the file.
 
 * **path** is the fully qualified path to the file being processed
 
