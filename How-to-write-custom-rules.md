@@ -2,7 +2,7 @@ You can create your own rules by creating classes that inherit from one of the f
 
 Custom rules should be put in the `site-rules` folder. The only difference between these classes is how and when they are called.
 
-* Classes that inherit from [[SuiteRule|The SuiteRule class]]` will be called once for each suite, and be handed an instance of the [[SuiteFile|The SuiteFile class]] class as its only parameter. 
+* Classes that inherit from [[SuiteRule|The SuiteRule class]] will be called once for each suite, and be handed an instance of the [[SuiteFile|The SuiteFile class]] class as its only parameter. 
 * Classes that inherit from [[ResourceRule|The ResourceRule class]]` will be called once for each resource file, and be handed an instance of the [[ResourceFile|The ResourceFile class]] class as its only parameter. 
 * Classes that inherit from [[TestRule|The TestRule class]] will be called once for each test case, and will be handed an instance of the [[Testcase|The Testcase class]] class as its only parameter.
 * Classes that inherit from [[KeywordRule|The KeywordRule class]] will be called once for each keyword, and will be handed an instance of the [[Keyword|The Keyword class]] class as its only parameter
