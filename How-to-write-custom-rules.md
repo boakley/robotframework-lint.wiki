@@ -2,10 +2,11 @@ You can create your own rules by creating classes that inherit from one of the f
 
 Custom rules should be put in the `site-rules` folder. The only difference between these classes is how and when they are called.
 
-* Classes that inherit from [[SuiteRule|The SuiteRule class]]` will be called once for each suite, and be handed an instance of the [[Suite|The Suite class]] class as its only parameter. 
+* Classes that inherit from [[SuiteRule|The SuiteRule class]]` will be called once for each suite, and be handed an instance of the [[SuiteFile|The SuiteFile class]] class as its only parameter. 
+* Classes that inherit from [[ResourceRule|The ResourceRule class]]` will be called once for each resource file, and be handed an instance of the [[ResourceFile|The ResourceFile class]] class as its only parameter. 
 * Classes that inherit from [[TestRule|The TestRule class]] will be called once for each test case, and will be handed an instance of the [[Testcase|The Testcase class]] class as its only parameter.
 * Classes that inherit from [[KeywordRule|The KeywordRule class]] will be called once for each keyword, and will be handed an instance of the [[Keyword|The Keyword class]] class as its only parameter
-* Classes that inherit from [[GeneralRule|The GeneralRule class]]` behave the same as if they inherit from [[SuiteRule|The SuiteRule class]]. This class is useful when you want to write a rule that receives an instance of the [[Suite|The Suite class]] class, but which may actually do a test that conceptually isn't against the suite.  
+* Classes that inherit from [[GeneralRule|The GeneralRule class]]` behave the same as if they inherit from [[SuiteRule|The SuiteRule class]]. This class is useful when you want to write a rule that receives an instance of the [[RobotFile|The RobotFile class]] class, but which may actually do a test that operates against the raw text, or against tables common to both suites and resource files. 
 
 ## Example
 
