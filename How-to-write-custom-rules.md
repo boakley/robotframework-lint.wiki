@@ -1,4 +1,4 @@
-You can create your own rules by creating classes that inherit from one of the following classes in `rflint.common`: [[SuiteRule|The SuiteRule class]], [[TestRule|The TestRule class]], [[KeywordRule|The KeywordRule class]] or [[GeneralRule|The GeneralRule class]]. 
+You can create your own rules by creating classes that inherit from one of the following classes in `rflint.common`: [[SuiteRule|The SuiteRule class]], [[ResourceRule|The ResourceRule class]], [[TestRule|The TestRule class]], [[KeywordRule|The KeywordRule class]] or [[GeneralRule|The GeneralRule class]]. 
 
 Custom rules should be put in the `site-rules` folder. The only difference between these classes is how and when they are called.
 
