@@ -10,7 +10,7 @@ Custom rules should be put in the `site-rules` folder. The only difference betwe
 
 ## Configurable rules
 
-Starting with version 0.5, rules can be configured from the command line with the `--configure`` option. To create a configurable rule you must add a `configure` method that takes one or more arguments. The arguments will be passed in, in the order that they appear on the command line.
+Starting with version 0.5, rules can be configured from the command line with the `--configure` option. To create a configurable rule you must add a `configure` method that takes one or more arguments. The arguments will be passed in, in the order that they appear on the command line.
 
 ### Example - Suite Rule
 
