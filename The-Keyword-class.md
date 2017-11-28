@@ -1,4 +1,4 @@
-The Keyword class represents a robotframework keyword. An instance of this object is what is passed to instances of [The KeywordRule class](KeywordRule). It has the following attributes:
+The Keyword class represents a robotframework keyword. An instance of this object is what is passed to instances of [The KeywordRule class](The-KeywordTable-class). It has the following attributes:
 
 * **linenumber** contains the line number in the suite or resource file where this keyword definition begins
 * **name** contains the name of the keyword
